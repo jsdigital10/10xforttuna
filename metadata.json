@@ -1,0 +1,6 @@
+{
+  "name": "10X FORTUNA",
+  "description": "Biosite profissional 10X FORTUNA com painel de jogos, indicadores de RTP simulado e plataforma integrada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
